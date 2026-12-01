@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,771 · **Forks**: 114 · **Open issues**: 115 · **Contributors**: 42
+- **Stars**: 5,773 · **Forks**: 114 · **Open issues**: 115 · **Contributors**: 42
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 0 | 0 | 3 | 0 | 2 | 0 |
-| 360d | 2025-12-05 | 1 | 3 | 5 | 2 | 7 | 4 |
-| last720d | 2024-12-10 | 4 | 35 | 5 | 27 | 11 | 121 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 0 | 0 | 3 | 0 | 2 | 0 |
+| 360d | 2025-12-06 | 1 | 3 | 5 | 2 | 7 | 4 |
+| last720d | 2024-12-11 | 4 | 35 | 5 | 27 | 11 | 121 |
 
 ## Release assets
 
@@ -77,6 +77,25 @@ Lowest-scoring checks:
 | [git-absorb.1](https://github.com/tummychow/git-absorb/releases/download/0.9.0/git-absorb.1) | 8.5 KiB | `other` |
 | [git-absorb.html](https://github.com/tummychow/git-absorb/releases/download/0.9.0/git-absorb.html) | 27.2 KiB | `other` |
 
+## Distribution status
+
+Reported by **102** distros on [repology.org](https://repology.org/project/git-absorb). **49** are ✅ on the latest upstream release, **44** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.9.0` | ✅ latest |
+| Debian 14 | `0.9.0` | ✅ latest |
+| Debian 13 | `0.6.17` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.6.17` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.6.11` | ⚠️ outdated |
+| Arch | `0.9.0` | ✅ latest |
+| Homebrew | `0.9.0` | ✅ latest |
+| Fedora rawhide | `0.9.0` | ✅ latest |
+| Nix unstable | `0.9.0` | ✅ latest |
+| Void | `0.9.0` | ✅ latest |
+| Alpine edge | `0.9.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.9.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for git-absorb lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `git-absorb` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +105,4 @@ Install metadata for git-absorb lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:37:39Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:32:30Z._

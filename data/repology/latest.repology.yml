@@ -1,4 +1,19 @@
 - repo: parrot
+  subrepo: parrot/main
+  srcname: rust-git-absorb
+  binnames:
+    - librust-git-absorb-dev
+    - git-absorb
+  visiblename: rust-git-absorb
+  version: 0.6.17
+  origversion: 0.6.17-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - andrewsh@debian.org
+  categories:
+    - misc
+- repo: parrot
   subrepo: parrot-updates/main
   srcname: rust-git-absorb
   binnames:
@@ -104,18 +119,6 @@
     - marian.buschsieweke@posteo.net
   licenses:
     - BSD-3-Clause
-- repo: aosc
-  srcname: app-devel/git-absorb
-  binname: git-absorb
-  visiblename: git-absorb
-  version: 0.9.0
-  origversion: null
-  status: newest
-  summary: Automatically write fixup! commits, similar to hg absort
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - devel
 - repo: alpine_3_22
   subrepo: community
   srcname: git-absorb
@@ -142,6 +145,21 @@
     - marian.buschsieweke@posteo.net
   licenses:
     - BSD-3-Clause
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: rust-git-absorb
+  binnames:
+    - git-absorb
+    - librust-git-absorb-dev
+  visiblename: rust-git-absorb
+  version: 0.6.6
+  origversion: 0.6.6-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - andrewsh@debian.org
+  categories:
+    - vcs
 - repo: alpine_3_23
   subrepo: community
   srcname: git-absorb
@@ -233,12 +251,38 @@
     - marian.buschsieweke@posteo.net
   licenses:
     - BSD-3-Clause
-- repo: parrot
-  subrepo: parrot/main
+- repo: alpine_3_24
+  subrepo: community
+  srcname: git-absorb
+  binname: git-absorb-doc
+  visiblename: git-absorb-doc
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: newest
+  summary: Automatically write fixup! commits, similar to hg absort (documentation)
+  maintainers:
+    - marian.buschsieweke@posteo.net
+  licenses:
+    - BSD-3-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: git-absorb
+  binname: git-absorb-fish-completion
+  visiblename: git-absorb-fish-completion
+  version: 0.9.0
+  origversion: 0.9.0-r0
+  status: newest
+  summary: Fish completions for git-absorb
+  maintainers:
+    - marian.buschsieweke@posteo.net
+  licenses:
+    - BSD-3-Clause
+- repo: pureos_landing
+  subrepo: landing/main
   srcname: rust-git-absorb
   binnames:
-    - librust-git-absorb-dev
     - git-absorb
+    - librust-git-absorb-dev
   visiblename: rust-git-absorb
   version: 0.6.17
   origversion: 0.6.17-2
@@ -247,33 +291,7 @@
     - pkg-rust-maintainers@alioth-lists.debian.net
     - andrewsh@debian.org
   categories:
-    - misc
-- repo: alpine_3_24
-  subrepo: community
-  srcname: git-absorb
-  binname: git-absorb-doc
-  visiblename: git-absorb-doc
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: newest
-  summary: Automatically write fixup! commits, similar to hg absort (documentation)
-  maintainers:
-    - marian.buschsieweke@posteo.net
-  licenses:
-    - BSD-3-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: git-absorb
-  binname: git-absorb-fish-completion
-  visiblename: git-absorb-fish-completion
-  version: 0.9.0
-  origversion: 0.9.0-r0
-  status: newest
-  summary: Fish completions for git-absorb
-  maintainers:
-    - marian.buschsieweke@posteo.net
-  licenses:
-    - BSD-3-Clause
+    - vcs
 - repo: alpine_3_24
   subrepo: community
   srcname: git-absorb
@@ -384,6 +402,18 @@
     - BSD-3-Clause
   categories:
     - Development/Tools
+- repo: aosc
+  srcname: app-devel/git-absorb
+  binname: git-absorb
+  visiblename: git-absorb
+  version: 0.9.0
+  origversion: null
+  status: newest
+  summary: Automatically write fixup! commits, similar to hg absort
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - devel
 - repo: arch
   subrepo: extra
   srcname: git-absorb
@@ -486,16 +516,6 @@
   origversion: null
   status: newest
   summary: git commit --fixup, but automatic
-- repo: termux
-  srcname: git-absorb
-  binname: git-absorb
-  visiblename: git-absorb
-  version: 0.9.0
-  origversion: null
-  status: newest
-  summary: git commit --fixup, but automatic
-  maintainers:
-    - gouranga.das.khulna@gmail.com
 - repo: debian_11
   subrepo: bullseye/main
   srcname: rust-git-absorb
@@ -551,6 +571,21 @@
   version: 0.9.0
   origversion: 0.9.0-2
   status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - andrewsh@debian.org
+  categories:
+    - misc
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: rust-git-absorb
+  binnames:
+    - librust-git-absorb-dev
+    - git-absorb
+  visiblename: rust-git-absorb
+  version: 0.6.9
+  origversion: 0.6.9-1
+  status: outdated
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - andrewsh@debian.org
@@ -720,17 +755,6 @@
     - BSD-3-Clause
   categories:
     - Unspecified
-- repo: nix_unstable
-  srcname: git-absorb
-  visiblename: git-absorb
-  version: 0.9.0
-  origversion: null
-  status: newest
-  summary: git commit --fixup, but automatic
-  maintainers:
-    - mail@beyermatthias.de
-  licenses:
-    - BSD-3-Clause
 - repo: fedora_42
   subrepo: release
   srcname: rust-git-absorb
@@ -749,24 +773,21 @@
     - BSD-3-Clause
   categories:
     - Unspecified
-- repo: fedora_43
-  subrepo: release
+- repo: raspbian_stable
+  subrepo: main
   srcname: rust-git-absorb
   binnames:
+    - librust-git-absorb-dev
     - git-absorb
-    - rust-git-absorb-devel
-    - rust-git-absorb+default-devel
-    - rust-git-absorb-debuginfo
-    - rust-git-absorb-debugsource
   visiblename: rust-git-absorb
-  version: 0.6.16
-  origversion: 0.6.16-3.fc43
-  status: legacy
-  summary: Git commit --fixup, but automatic
-  licenses:
-    - BSD-3-Clause
+  version: 0.6.17
+  origversion: 0.6.17-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - andrewsh@debian.org
   categories:
-    - Unspecified
+    - misc
 - repo: fedora_43
   subrepo: updates
   srcname: rust-git-absorb
@@ -780,6 +801,24 @@
   version: 0.9.0
   origversion: 0.9.0-4.fc43
   status: newest
+  summary: Git commit --fixup, but automatic
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: rust-git-absorb
+  binnames:
+    - git-absorb
+    - rust-git-absorb-devel
+    - rust-git-absorb+default-devel
+    - rust-git-absorb-debuginfo
+    - rust-git-absorb-debugsource
+  visiblename: rust-git-absorb
+  version: 0.6.16
+  origversion: 0.6.16-3.fc43
+  status: legacy
   summary: Git commit --fixup, but automatic
   licenses:
     - BSD-3-Clause
@@ -885,26 +924,77 @@
     - Unicode-DFS-2016
   categories:
     - dev-vcs
-- repo: opensuse_tumbleweed
-  subrepo: src-oss
-  srcname: git-absorb
-  binnames:
-    - git-absorb
-    - git-absorb-debuginfo
-    - git-absorb-debugsource
-    - git-absorb-bash-completion
-    - git-absorb-fish-completion
-    - git-absorb-nushell-completion
-    - git-absorb-zsh-completion
-  visiblename: git-absorb
+- repo: liguros_develop
+  srcname: dev-vcs/git-absorb
+  visiblename: dev-vcs/git-absorb
   version: 0.9.0
-  origversion: 0.9.0-1.1
+  origversion: null
   status: newest
-  summary: git commit --fixup, but automatic
+  summary: Automatically absorb staged changes into git current branch
+  maintainers:
+    - dlan@gentoo.org
+    - arthurzam@gentoo.org
+  licenses:
+    - BSD
+    - Apache-2.0
+    - MIT
+    - Unicode-DFS-2016
+  categories:
+    - dev-vcs
+- repo: raspbian_testing
+  subrepo: main
+  srcname: rust-git-absorb
+  binnames:
+    - librust-git-absorb-dev
+    - git-absorb
+  visiblename: rust-git-absorb
+  version: 0.9.0
+  origversion: 0.9.0-2
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - andrewsh@debian.org
+  categories:
+    - misc
+- repo: solus
+  srcname: git-absorb
+  binname: git-absorb-dbginfo
+  visiblename: git-absorb-dbginfo
+  version: 0.9.0
+  origversion: null
+  status: newest
+  summary: Debug symbols for git-absorb
+  maintainers:
+    - silke@slxh.eu
   licenses:
     - BSD-3-Clause
   categories:
-    - Unspecified
+    - debug
+- repo: termux
+  srcname: git-absorb
+  binname: git-absorb
+  visiblename: git-absorb
+  version: 0.9.0
+  origversion: null
+  status: newest
+  summary: git commit --fixup, but automatic
+  maintainers:
+    - gouranga.das.khulna@gmail.com
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: rust-git-absorb
+  binnames:
+    - librust-git-absorb-dev
+    - git-absorb
+  visiblename: rust-git-absorb
+  version: 0.6.6
+  origversion: 0.6.6-2build2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - andrewsh@debian.org
+  categories:
+    - universe/misc
 - repo: gentoo
   srcname: dev-vcs/git-absorb
   visiblename: dev-vcs/git-absorb
@@ -989,65 +1079,21 @@
     - Unicode-DFS-2016
   categories:
     - dev-vcs
-- repo: parabola
-  subrepo: extra
-  srcname: git-absorb
-  binname: git-absorb
-  visiblename: git-absorb
-  version: 0.9.0
-  origversion: 0.9.0-2
-  status: newest
-  summary: git commit --fixup, but automatic
-  licenses:
-    - BSD-3-Clause
-- repo: liguros_develop
-  srcname: dev-vcs/git-absorb
-  visiblename: dev-vcs/git-absorb
-  version: 0.9.0
-  origversion: null
-  status: newest
-  summary: Automatically absorb staged changes into git current branch
-  maintainers:
-    - dlan@gentoo.org
-    - arthurzam@gentoo.org
-  licenses:
-    - BSD
-    - Apache-2.0
-    - MIT
-    - Unicode-DFS-2016
-  categories:
-    - dev-vcs
-- repo: liguros_develop
-  srcname: dev-vcs/git-absorb
-  visiblename: dev-vcs/git-absorb
-  version: 0.7.0
-  origversion: null
-  status: legacy
-  summary: Automatically absorb staged changes into git current branch
-  maintainers:
-    - dlan@gentoo.org
-    - arthurzam@gentoo.org
-  licenses:
-    - BSD
-    - MIT
-    - Unicode-DFS-2016
-  categories:
-    - dev-vcs
-- repo: ubuntu_22_04
-  subrepo: jammy/universe
+- repo: pardus_21
+  subrepo: main
   srcname: rust-git-absorb
   binnames:
     - librust-git-absorb-dev
     - git-absorb
   visiblename: rust-git-absorb
   version: 0.6.6
-  origversion: 0.6.6-2build2
+  origversion: 0.6.6-2
   status: outdated
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - andrewsh@debian.org
   categories:
-    - universe/misc
+    - misc
 - repo: ubuntu_24_04
   subrepo: noble/universe
   srcname: rust-git-absorb
@@ -1078,6 +1124,22 @@
     - andrewsh@debian.org
   categories:
     - universe/misc
+- repo: liguros_develop
+  srcname: dev-vcs/git-absorb
+  visiblename: dev-vcs/git-absorb
+  version: 0.7.0
+  origversion: null
+  status: legacy
+  summary: Automatically absorb staged changes into git current branch
+  maintainers:
+    - dlan@gentoo.org
+    - arthurzam@gentoo.org
+  licenses:
+    - BSD
+    - MIT
+    - Unicode-DFS-2016
+  categories:
+    - dev-vcs
 - repo: liguros_develop
   srcname: dev-vcs/git-absorb
   visiblename: dev-vcs/git-absorb
@@ -1198,96 +1260,37 @@
     - mail@beyermatthias.de
   licenses:
     - BSD-3-Clause
-- repo: pardus_21
-  subrepo: main
-  srcname: rust-git-absorb
-  binnames:
-    - librust-git-absorb-dev
-    - git-absorb
-  visiblename: rust-git-absorb
-  version: 0.6.6
-  origversion: 0.6.6-2
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - andrewsh@debian.org
-  categories:
-    - misc
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: rust-git-absorb
-  binnames:
-    - git-absorb
-    - librust-git-absorb-dev
-  visiblename: rust-git-absorb
-  version: 0.6.6
-  origversion: 0.6.6-2
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - andrewsh@debian.org
-  categories:
-    - vcs
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: rust-git-absorb
-  binnames:
-    - git-absorb
-    - librust-git-absorb-dev
-  visiblename: rust-git-absorb
-  version: 0.6.17
-  origversion: 0.6.17-2
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - andrewsh@debian.org
-  categories:
-    - vcs
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: rust-git-absorb
-  binnames:
-    - librust-git-absorb-dev
-    - git-absorb
-  visiblename: rust-git-absorb
-  version: 0.6.9
-  origversion: 0.6.9-1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - andrewsh@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: rust-git-absorb
-  binnames:
-    - librust-git-absorb-dev
-    - git-absorb
-  visiblename: rust-git-absorb
-  version: 0.6.17
-  origversion: 0.6.17-2
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - andrewsh@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: rust-git-absorb
-  binnames:
-    - librust-git-absorb-dev
-    - git-absorb
-  visiblename: rust-git-absorb
+- repo: nix_unstable
+  srcname: git-absorb
+  visiblename: git-absorb
   version: 0.9.0
-  origversion: 0.9.0-2
+  origversion: null
   status: newest
+  summary: git commit --fixup, but automatic
   maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - andrewsh@debian.org
+    - mail@beyermatthias.de
+  licenses:
+    - BSD-3-Clause
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: git-absorb
+  binnames:
+    - git-absorb
+    - git-absorb-debuginfo
+    - git-absorb-debugsource
+    - git-absorb-bash-completion
+    - git-absorb-fish-completion
+    - git-absorb-nushell-completion
+    - git-absorb-zsh-completion
+  visiblename: git-absorb
+  version: 0.9.0
+  origversion: 0.9.0-1.1
+  status: newest
+  summary: git commit --fixup, but automatic
+  licenses:
+    - BSD-3-Clause
   categories:
-    - misc
+    - Unspecified
 - repo: scoop
   subrepo: main
   binname: git-absorb
@@ -1311,20 +1314,6 @@
     - BSD-3-Clause
   categories:
     - programming.tools
-- repo: solus
-  srcname: git-absorb
-  binname: git-absorb-dbginfo
-  visiblename: git-absorb-dbginfo
-  version: 0.9.0
-  origversion: null
-  status: newest
-  summary: Debug symbols for git-absorb
-  maintainers:
-    - silke@slxh.eu
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - debug
 - repo: ubuntu_25_10
   subrepo: questing/universe
   srcname: rust-git-absorb
